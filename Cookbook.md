@@ -8,4 +8,4 @@ thanks to [@moxie](https://github.com/moxie) from [#41](https://github.com/tapaj
 
 
 # Reference Links
-* [Full Samples at Dropbox.md](https://www.dropbox.com/sh/hckqzeeexk0l4sa/84W-DzCLRz/programming/ruby_highrise_api.md) from [@ripowell](https://github.com/rlpowell)
+* [Full Samples at Dropbox.md](https://www.dropbox.com/sh/hckqzeeexk0l4sa/84W-DzCLRz/programming/ruby_highrise_api.md) from [@rlpowell](https://github.com/rlpowell)
